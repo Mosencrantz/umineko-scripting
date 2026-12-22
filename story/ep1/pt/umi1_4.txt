@@ -482,7 +482,7 @@
 `"O doutor Nanjo não tem examinado ele?"`
 `"Ele confia no doutor Nanjo.`
 ` ...Parece que ele pode ser examinado quando está de bom humor."`
-`"......Eu não posso examinar as condições dele, mas se eu tentar recomendar um remédio ou hospitalizá‐lo, ele vai se recusar a escutar.`
+`"......Eu estou acompanhando a condição dele, mas se eu tentar recomendar um remédio ou hospitalizá‐lo, ele vai se recusar a escutar.`
 ` ......Eu só tenho sido capaz de ficar observando."`
 `"É verdade que existem pessoas que não gostam de médicos...`
 ` Ainda assim, que aborrecimento!"`
@@ -580,7 +580,7 @@
 ` Lugares para esquiar, jogar golfe, piscinas públicas.`
 ` Resorts e parques temáticos!"`
 `"Você já foi à Delsney Land, que abriu há alguns anos?`
-` Que parte temático magnífico!`
+` Que parque temático magnífico!`
 ` Nele, mesmo adultos e crianças podem se divertir com suas famílias."`
 `"A velha era, onde apenas as virtudes de se dedicar de forma altruísta ao seu país, sem considerar sua família, chegou ao fim.`
 ` Agora, como as pessoas mais prósperas do mundo, nós finalmente podemos aceitar isso."`
